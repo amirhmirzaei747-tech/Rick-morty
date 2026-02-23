@@ -1,2 +1,2 @@
 User-Agent: *
-Disallow:
+Sitemap: https://incomparable-bombolone-428fb9.netlify.app/sitemap.xml
